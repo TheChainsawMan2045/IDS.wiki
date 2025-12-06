@@ -26,10 +26,10 @@ Elasticsearch _bulk API requires this format:
 { "alert": "...", "llm_summary": "...", ... }
 
 4. Elasticsearch
-We created an index:
+We created an index: 
 enriched-alerts
 
 5. Kibana Visualization
-We created a data view:
+We created a data view: 
 enriched-alerts-view
 
