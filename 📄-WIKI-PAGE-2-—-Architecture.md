@@ -14,9 +14,9 @@ Format: JSON list of alert objects.
 
 The script performs 3 tasks:
 
-✔ Adds llm_summary
-✔ Adds llm_recommendations
-✔ Adds llm_severity
+ Adds llm_summary
+ Adds llm_recommendations
+ Adds llm_severity
 
 This transforms the data into something analysts can read quickly.
 
